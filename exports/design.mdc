@@ -1,7 +1,7 @@
 ---
 description: design — visual craft for AI-built interfaces. Apply when building, restyling, auditing, or studying any UI, especially to remove the generated/template look.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # design (Cursor rules export)

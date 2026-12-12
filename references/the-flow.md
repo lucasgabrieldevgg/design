@@ -52,7 +52,7 @@ A direction card ends with the **difference check**: set beside the benchmark si
 
 - The most representative page or the key flow first, checked, then spread outward.
 - Real content at real sizes: sample data written like a real product would ship it; mock data, generated images, and not-yet-wired actions go in the delivery note, never on the canvas ("示例", "button not wired" on screen is a shipped tell). No invented business results, testimonials, or metrics.
-- Every interactive primitive gets the full 8-state treatment ([motion-states.md](references/motion-states.md)) as it is built, not "later".
+- Every interactive primitive gets the full 8-state treatment ([motion-states.md](motion-states.md)) as it is built, not "later".
 - Existing project: reuse the effective design variables, components, and interaction habits; fix at the source (the token), not per-page; never mix an unrelated refactor into visual work.
 
 ## Phase 4 — Evidence and independent review
