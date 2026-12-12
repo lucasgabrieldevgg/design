@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="design logo"></p>
+
 # design
+
+> Visual craft for AI-built interfaces — designed, not generated.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **visual craft in AI-built interfaces** — born by carrying the design track out of `theskill` (where it shared a repo with the code track) and merging the best design skills found on GitHub, with `Nutlope/hallmark` (★30k, MIT) as the structural backbone. One discipline: interfaces that read as *designed*, not *generated* — visually and structurally.
 
