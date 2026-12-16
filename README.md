@@ -47,7 +47,7 @@ Plus a Cursor rules export at `exports/design.mdc`.
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/design.git ~/.claude/skills/design
+git clone https://github.com/lucsdevgg/design.git ~/.claude/skills/design
 ```
 
 **Cursor:** copy `exports/design.mdc` to `.cursor/rules/design.mdc`.
