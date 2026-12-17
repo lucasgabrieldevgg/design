@@ -1,7 +1,7 @@
 ---
 name: design
 description: "Visual craft for AI-built interfaces: UI that reads designed, not generated. Modes: DE-SLOP audits HTML/CSS/components against the banned-trope matrix and structural-sameness fingerprint, returning a ranked punch list; CREATE builds new pages spec-first — Design Read, three directions from different macrostructure families, one committed visual world (five archetypes, full tokens), then code; RESTYLE professionally reworks an existing app (typography, color/surface, spacing, motion, 8-state primitives) preserving behavior; STUDY extracts DNA (macrostructure, archetype, type pairing, color anchors) from a screenshot/URL the user admires, optionally locking a portable design.md. Covers tropes, typography/color, layout, accessibility floors, pre-emit gates. Use for ANY request about how an interface looks/feels — 'make it look professional', 'this looks AI-generated', 'fix the design', 'redesign this', 'audit my UI', 'de-slop my app' — and picking from the license-labeled catalog."
-version: 1.0.0
+version: 1.1.0
 license: MIT for the synthesis; upstream content keeps its own licenses - see ATTRIBUTION.md
 ---
 
@@ -86,6 +86,24 @@ Typical combinations: "Build a dashboard" → structure (pick the family) → ar
 ## Calibration, not uniformity
 
 The failure mode to avoid: producing a new template. Perfectly uniform spacing, identical rhythm everywhere, one radius on everything — that is also a machine signature. Human design has deliberate asymmetry, one section that breaks the grid on purpose. The gates ask *was this decided?* — a documented inconsistency passes; an accidental one fails. Break a rule loudly and once, not timidly and everywhere.
+
+## House i18n pattern — Lucas (2026-12-17)
+
+For Lucas's user-facing products, unless he says otherwise: **English is the
+original/default language**, a language selector appears on first open, the
+choice persists in `localStorage`, applies consistently across pages and
+sessions, the selector stays reachable (settings/globe), `<html lang>`
+follows the choice, and each language has one string dictionary with the
+same keys (parity test). This overrides generic "PT-BR UI by default" and
+"resist i18n scaffolding" advice for his products — the second language is
+a known requirement, not speculation. Acceptance: first-open selector,
+reload persistence, full-surface switch, no wrong-language flash, no
+hardcoded UI strings outside the dictionaries.
+
+Design surface of it: the first-open language menu is part of the landing
+composition (never blocking entry), the globe/settings selector uses the
+same tokens as other controls, and text-length variance across languages
+is a layout test case (longest-language pass before ship).
 
 ## Relationship to the sibling skills
 
